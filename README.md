@@ -19,7 +19,7 @@ Press a big button and every Christmas light turns on (with a jingle). Press aga
 | – | Hook-up wire, plus solder, Wago connectors or screw terminals | GND goes to both the ring and the button, so it has to be split |
 | 1 | **USB-C cable and 5 V USB power supply** | keeps the Nesso powered; its battery covers short unplugs |
 | optional | 330 Ω resistor | in series with the ring's data line, if the ring flickers |
-| optional | Enclosure / box for the button | |
+| optional | Enclosure / box for the button | see the example igloo shell in [3D-printed shell](#3d-printed-shell-example) |
 
 **Tools:**
 - a computer with the Arduino IDE 2.x (or `arduino-cli`);
@@ -40,6 +40,9 @@ Press a big button and every Christmas light turns on (with a jingle). Press aga
 | `bigbutton.ino` | the sketch |
 | `sketch.yaml` | the board and options for `arduino-cli`, so no extra flags are needed |
 | `README.md` | this guide |
+| `3d/igloo.f3d` | example igloo shell, Fusion 360 source |
+| `3d/igloo.stl` | the same igloo, ready to slice |
+| `3d/igloo.png` | a render of the igloo |
 
 ## Wiring
 
@@ -128,6 +131,19 @@ The ring runs in its own task, so it keeps animating while the jingle plays.
   - **Pairing m:ss** while the network is open;
   - while you hold the button, what releasing it will do (**pair plugs** or **FORGET ALL**).
 - **Bottom right:** the battery level as a percentage and an icon. It is green above 50 %, orange above 20 % and red below that. A yellow bolt means the battery is charging over USB. It shows `--%` until the fuel gauge gives a valid reading. The level is read every 5 s.
+
+## 3D-printed shell (example)
+
+![Igloo shell](3d/igloo.png)
+
+An example igloo-shaped shell, with a block pattern, an entrance tunnel and an opening at the top.
+
+| File | Use |
+|------|-----|
+| [`3d/igloo.f3d`](3d/igloo.f3d) | Fusion 360 source, to edit the shape or resize the openings for your button |
+| [`3d/igloo.stl`](3d/igloo.stl) | mesh to slice and print |
+
+The STL measures about **330 × 251 × 122 mm**, assuming millimetres: the dome is about 212 mm across and the tunnel sticks out to one side. That is larger than many print beds. You may need to scale it down, split it, or print it on a large-format printer. Check the top opening against your button's size before printing.
 
 ## Notes
 
