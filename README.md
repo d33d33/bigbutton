@@ -11,10 +11,10 @@ Press a big button and every Christmas light turns on (with a jingle). Press aga
 
 | Qty | Part | Notes |
 |-----|------|-------|
-| 1 | **Arduino Nesso N1** | ESP32-C6 with Zigbee, screen, buzzer and battery built in |
-| 1 or more | **Innr SP 240 or OSP 240 Zigbee smart plug** | one per light string, or per power strip of light strings |
-| 1 | **Big push button**, normally-open contact | arcade or mushroom style |
-| 1 | **NeoPixel ring, 12 LEDs, RGBW (SK6812)** | an RGB-only (WS2812) ring also works with one setting change (see [Wiring](#wiring)) |
+| 1 | **[Arduino Nesso N1](https://docs.arduino.cc/hardware/nesso-n1/)** (SKU TPX00227) | ESP32-C6 with Zigbee, screen, buzzer and battery built in |
+| 1 or more | **[Innr Zigbee smart plug](https://www.amazon.fr/dp/B0FL83D4DS)** (SP 240 / OSP 240) | one per light string, or per power strip of light strings |
+| 1 | **[Big arcade push button](https://www.amazon.fr/dp/B071FSKY6Q)** | only its normally-open contact is used; power any built-in lamp separately |
+| 1 | **[Adafruit NeoPixel ring, 12 LEDs](https://www.amazon.fr/dp/B00KAE3R1U)** | the sketch defaults to an RGBW ring; for an RGB ring, change `RING_TYPE` (see [Wiring](#wiring)) |
 | 1 | **Grove cable** with bare ends, or Grove-to-Dupont | connects the button and the ring to the Nesso |
 | – | Hook-up wire, plus solder, Wago connectors or screw terminals | GND goes to both the ring and the button, so it has to be split |
 | 1 | **USB-C cable and 5 V USB power supply** | keeps the Nesso powered; its battery covers short unplugs |
