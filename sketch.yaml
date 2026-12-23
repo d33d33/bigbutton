@@ -1,0 +1,1 @@
+default_fqbn: esp32:esp32:arduino_nesso_n1:ZigbeeMode=zczr,PartitionScheme=zigbee_zczr
